@@ -1,129 +1,146 @@
+# LuxeLane – Full-Stack Fashion E-Commerce Website
 
-# LuxeLane — Full-Stack E-Commerce Website
+A modern, elegant and responsive fashion e-commerce platform built with React, Node.js, Express.js and PostgreSQL.
 
-LuxeLane is a modern fashion e-commerce portfolio project built with React, Node.js, Express.js and PostgreSQL.
+LuxeLane provides a complete online shopping experience with product browsing, customer authentication, shopping cart, wishlist, checkout and order tracking.
 
-## Features
+## ✨ Features
 
-- Responsive fashion storefront
+- Modern and responsive fashion storefront
+- Premium homepage design and promotional banners
 - Dynamic product catalogue
-- Product details and category browsing
+- Product search, category filtering and sorting
+- Product details pages
 - Customer registration and login
 - JWT-based authentication
 - Secure password hashing
 - Email-based password recovery
-- Customer profile and logout
+- Customer profile management
 - Persistent shopping cart
 - Customer-specific wishlist
-- Secure checkout
-- Cash on Delivery
-- Simulated card payments
-- Order history
-- Order tracking
-- Automatic inventory deduction
-- Server-side stock and price validation
-- API rate limiting and security headers
+- Shopping cart quantity management
+- Checkout and Cash on Delivery option
+- Order confirmation and order tracking
+- Order status management
+- FAQ and customer support pages
+- PostgreSQL database integration
+- RESTful Product CRUD APIs
 
-## Technology Stack
+## 🛠️ Technologies Used
 
-### Frontend
-- React
+**Frontend**
+- React.js
 - Vite
-- React Router
-- Context API
-- Lucide React
+- JavaScript
 - CSS
+- Lucide React Icons
 
-### Backend
+**Backend**
 - Node.js
 - Express.js
+- REST API
+
+**Database**
 - PostgreSQL
-- JWT
-- Bcrypt.js
-- Nodemailer
-- Helmet
-- Express Rate Limit
-- Validator.js
 
-## Database
+**Authentication & Security**
+- JSON Web Token (JWT)
+- bcryptjs
+- Input Validation
 
-The PostgreSQL database contains seven relational tables:
+## 📸 Project Screenshots
 
-- users
-- products
-- cart_items
-- wishlist_items
-- orders
-- order_items
-- password_reset_tokens
+### Homepage
+![Homepage](screenshots/01-homepage-hero.png)
 
-## Installation
+### Trending Products
+![Trending Products](screenshots/02-trending-products.png)
 
-### Frontend
+### Categories & Hero Slider
+![Categories](screenshots/03-categories-and-hero-slider.png)
+
+### Promotional Banners
+![Promotional Banners](screenshots/04-promotional-banners.png)
+
+### Featured Collection
+![Featured Collection](screenshots/05-featured-collection-benefits.png)
+
+### Newsletter & Footer
+![Newsletter Footer](screenshots/06-newsletter-footer.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/07-shopping-cart.png)
+
+### Wishlist
+![Wishlist](screenshots/08-wishlist.png)
+
+### All Products
+![All Products](screenshots/09-shop-all-products.png)
+
+### Frequently Asked Questions
+![FAQ](screenshots/10-faq.png)
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/iqra-lashari/LuxeLane-Ecommerce.git
+```
+
+### 2. Open the Project
+
+```bash
+cd LuxeLane-Ecommerce
+```
+
+### 3. Install Frontend Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the Frontend
+
+```bash
 npm run dev
 ```
 
-### Backend
+### 5. Start the Backend
+
+Open another terminal:
 
 ```bash
 cd backend
 npm install
-```
-
-Create a PostgreSQL database named luxelane_db.
-
-Import schema.sql followed by seed.sql using PostgreSQL psql.
-
-Create a .env file using .env.example as a reference.
-
-Configure database credentials, JWT secret and email settings.
-
-```bash
 npm run dev
 ```
 
-## Local Development
+Make sure PostgreSQL is running and the backend environment variables are configured in `backend/.env`.
 
-Frontend: http://localhost:5173
+## 🗄️ Database
 
-Backend: http://localhost:5000
+LuxeLane uses PostgreSQL for storing application data, including products, customer accounts and orders.
 
-## Security
+## 💳 Checkout Information
 
-- JWT-protected customer APIs
-- Bcrypt password hashing
-- Hashed password reset tokens
-- Password reset expiration
-- Parameterized SQL queries
-- API rate limiting
-- Helmet security middleware
-- Customer data isolation
-- Public product modification restrictions
-- Transaction-based order placement
+The current checkout includes a Cash on Delivery demonstration flow. No real payment is processed.
 
-## Testing
+Live payment gateway and courier integration are not included.
 
-- Product CRUD testing
-- Authentication testing
-- Shopping cart testing
-- Wishlist testing
-- Order management testing
-- Customer data isolation testing
-- 11 security API checks passed
-- 15 advanced API checks passed
-- Successful frontend production build
+## 🎯 Project Purpose
 
-## Project Scope
+LuxeLane is a full-stack portfolio project developed to demonstrate modern frontend development, backend API development, database integration, authentication and e-commerce functionality.
 
-LuxeLane is a portfolio demonstration project.
-Payments are simulated and no real transactions
-are processed. Live courier tracking and an admin
-dashboard are outside the current project scope.
+## 👩‍💻 Developer
 
-## Developer
+**Iqra Lashari**
 
-Built as a full-stack software development
-portfolio project.
+GitHub: [iqra-lashari](https://github.com/iqra-lashari)
+
+Project Repository: [LuxeLane-Ecommerce](https://github.com/iqra-lashari/LuxeLane-Ecommerce)
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
+
